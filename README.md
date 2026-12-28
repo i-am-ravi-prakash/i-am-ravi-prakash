@@ -23,13 +23,15 @@ As a **Tech Lead at Ascendion**, I work on distributed systems, backend architec
 
 ### [AI Incident Copilot](https://github.com/i-am-ravi-prakash/ai-incident-copilot)
 
-An AI assistant that helps engineers diagnose simulated service failures and verify recovery.
+An Agentic AI platform for automated incident investigation, evidence-based root cause analysis, and human-supervised remediation of simulated distributed system failures.
 
-- Investigates incidents using AI agents and MCP tools to inspect logs and metrics.
-- Uses hybrid search to retrieve relevant runbooks and past incidents.
-- Requires operator approval for recovery actions and checks fresh metrics before closing an incident.
+- Designed multi-step **LLM-powered investigation workflows** using Spring AI and Model Context Protocol (MCP) to collect and correlate application logs, operational metrics, and deployment information.
+- Implemented **Retrieval-Augmented Generation (RAG)** using vector embeddings, pgvector, and hybrid search to retrieve relevant runbooks and historical incidents.
+- Built evidence-grounded AI reasoning with citation validation, deterministic recovery policies, and human-in-the-loop approval workflows to mitigate hallucinations and unsafe actions.
+- Engineered asynchronous incident processing, fault-tolerant recovery workflows, and post-remediation verification using fresh operational telemetry.
+- Developed repeatable AI evaluation workflows to assess retrieval quality, investigation accuracy, and evidence grounding.
 
-**Tech stack** · Java 21 · Spring Boot · Spring AI · Kafka · PostgreSQL · pgvector · Docker
+**Tech stack** · Java 21 · Spring Boot · Spring AI · LLMs · Agentic AI · MCP · RAG · Ollama · OpenAI · PostgreSQL · pgvector · Apache Kafka · Docker
 
 ### [CodePilot AI Orchestrator](https://github.com/i-am-ravi-prakash/codepilot-ai-orchestrator)
 
@@ -41,14 +43,17 @@ A developer tool that turns natural language requests into structured engineerin
 
 **Tech stack** · Python · OpenAI · Git · REST APIs
 
-### [Digital Wallet & Payment System](https://github.com/i-am-ravi-prakash/digital-wallet-payment-system)
+### [Digital Wallet & Payment Processing System](https://github.com/i-am-ravi-prakash/digital-wallet-payment-system)
 
-A digital wallet simulator for peer-to-peer transfers, payment requests and bank withdrawals using simulated INR balances.
+A distributed, event-driven digital wallet and payment processing system designed around financial consistency, concurrency control, fault tolerance, and reliable transaction processing across independently deployed services.
 
-- Handles delayed bank responses by reserving funds until the withdrawal outcome is confirmed.
-- Reconciles transactions with a simulated bank and publishes receipts through Kafka.
+- Architected independent wallet and simulated banking services supporting peer-to-peer payments, money requests, deposits, withdrawals, and transaction history.
+- Implemented **double-entry bookkeeping, database-level locking, ACID transactions, and idempotent payment processing** to prevent double spending and duplicate transactions.
+- Designed asynchronous payment settlement, fund reservation, and reconciliation workflows to handle network timeouts, partial failures, and uncertain transaction outcomes.
+- Implemented the **Transactional Outbox and Inbox patterns** using Apache Kafka for reliable event delivery and duplicate-safe receipt processing.
+- Conducted concurrent load and stress testing with up to 256 clients, achieving approximately **60 peak payment TPS and 3,600 read requests/sec** in an isolated local benchmark with an increased per-IP limit, with zero ledger discrepancies across 20,000+ successful payment transactions.
 
-**Tech stack** · Java · Spring Boot · PostgreSQL · Apache Kafka
+**Tech stack** · Java 21 · Spring Boot · PostgreSQL · Apache Kafka · REST APIs · JWT · BCrypt · Flyway · Docker · Maven
 
 ## Current Focus
 
