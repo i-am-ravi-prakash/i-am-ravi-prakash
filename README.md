@@ -43,7 +43,14 @@ A developer tool that turns natural language requests into structured engineerin
 
 ### Digital Wallet & Payment System
 
-*Private repository · Source code is not publicly available.*
+A digital wallet simulator for peer-to-peer transfers, payment requests and bank withdrawals using simulated INR balances.
+
+- Handles delayed bank responses by reserving funds until the withdrawal outcome is confirmed.
+- Reconciles transactions with a simulated bank and publishes receipts through Kafka.
+
+**Tech stack** · Java · Spring Boot · PostgreSQL · Apache Kafka
+
+*Source code is private.*
 
 ## Current Focus
 
