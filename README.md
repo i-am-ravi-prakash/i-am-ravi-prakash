@@ -59,4 +59,4 @@ A digital wallet simulator for peer-to-peer transfers, payment requests and bank
 
 ## Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/i-am-ravi-prakash/) · [GitHub](https://github.com/i-am-ravi-prakash)
+[LinkedIn](https://www.linkedin.com/in/i-am-ravi-prakash/) · [X (Twitter)](https://x.com/i_am_prara)
