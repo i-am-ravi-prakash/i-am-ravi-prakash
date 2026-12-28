@@ -41,7 +41,7 @@ A developer tool that turns natural language requests into structured engineerin
 
 **Tech stack** · Python · OpenAI · Git · REST APIs
 
-### Digital Wallet & Payment System
+### [Digital Wallet & Payment System](https://github.com/i-am-ravi-prakash/digital-wallet-payment-system)
 
 A digital wallet simulator for peer-to-peer transfers, payment requests and bank withdrawals using simulated INR balances.
 
@@ -49,8 +49,6 @@ A digital wallet simulator for peer-to-peer transfers, payment requests and bank
 - Reconciles transactions with a simulated bank and publishes receipts through Kafka.
 
 **Tech stack** · Java · Spring Boot · PostgreSQL · Apache Kafka
-
-*Source code is private.*
 
 ## Current Focus
 
