@@ -41,6 +41,10 @@ A developer tool that turns natural language requests into structured engineerin
 
 **Tech stack** · Python · OpenAI · Git · REST APIs
 
+### Digital Wallet & Payment System
+
+*Private repository · Source code is not publicly available.*
+
 ## Current Focus
 
 - Designing scalable, resilient distributed systems
